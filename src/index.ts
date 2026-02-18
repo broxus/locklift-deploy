@@ -52,7 +52,7 @@ addPlugin({
           .name("deploy")
           .option("--disable-build", "Disable automatic contracts build", false)
           .option("-t, --tags [value...]", "Tags for deploy")
-          .option("-f, --force", "Force deploy")
+          .option("-fd, --force-deploy", "Force deploy")
           .option("-r, --reset", "Reset deployments store")
           .action(async (option: ExtenderActionParams & { tags?: Array<string>; reset?: boolean; force?: boolean }) => {
             if (!option.network) {
